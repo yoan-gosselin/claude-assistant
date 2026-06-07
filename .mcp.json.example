@@ -1,0 +1,48 @@
+{
+  "_comment": "Example MCP server configuration. Copy to .mcp.json (git-ignored) and fill in. Only the openapi server is required for the core demo; the rest are optional integrations used by various skills. Env vars are read from .env.",
+  "mcpServers": {
+    "openapi": {
+      "command": "node",
+      "args": [
+        "--env-file=.env",
+        "/absolute/path/to/openapi-mcp-server/dist/index.js"
+      ],
+      "env": {
+        "API_SPEC_URL": "${API_SPEC_URL}",
+        "API_BASE_URL": "${API_BASE_URL}",
+        "API_KEY": "${API_KEY}"
+      }
+    },
+    "notion": {
+      "command": "npx",
+      "args": ["-y", "@notionhq/notion-mcp-server"],
+      "env": {
+        "OPENAPI_MCP_HEADERS": "{\"Authorization\": \"Bearer ${NOTION_API_KEY}\", \"Notion-Version\": \"2022-06-28\"}"
+      }
+    },
+    "apify": {
+      "command": "npx",
+      "args": ["-y", "@apify/actors-mcp-server"],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_API_TOKEN}"
+      }
+    },
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase",
+        "--access-token",
+        "${SUPABASE_ACCESS_TOKEN}",
+        "--project-ref",
+        "${SUPABASE_PROJECT_ID}"
+      ]
+    },
+    "todoist": {
+      "url": "https://ai.todoist.net/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TODOIST_API_KEY}"
+      }
+    }
+  }
+}

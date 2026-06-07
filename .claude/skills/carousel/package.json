@@ -1,0 +1,13 @@
+{
+  "name": "carousel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Render branded social carousels from a JSON spec to PNG slides.",
+  "scripts": {
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}

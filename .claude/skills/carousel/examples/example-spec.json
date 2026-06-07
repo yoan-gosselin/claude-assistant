@@ -1,0 +1,48 @@
+{
+  "format": "instagram_portrait",
+  "logo": true,
+  "slides": [
+    {
+      "type": "hook",
+      "headline": ["1 in 3 projects", "blows the schedule."],
+      "accentLine": 1,
+      "subtext": "Here's how ours don't.",
+      "underlineSubtext": true
+    },
+    {
+      "type": "chart",
+      "headline": ["Where schedules", "actually slip."],
+      "accentLine": 1,
+      "note": "(days lost per project, before vs after)",
+      "bars": [
+        { "label": "Permitting", "a": 12, "b": 5 },
+        { "label": "Crew gaps", "a": 9, "b": 2 },
+        { "label": "Rework", "a": 7, "b": 2 },
+        { "label": "Materials", "a": 8, "b": 3 }
+      ]
+    },
+    {
+      "type": "stat",
+      "headline": ["On-time", "delivery."],
+      "accentLine": 1,
+      "stat": "94%",
+      "statUnit": "of projects"
+    },
+    {
+      "type": "point",
+      "headline": ["The fix isn't", "working faster."],
+      "accentLine": 1,
+      "bullets": [
+        "Lock the schedule early",
+        "Right crew on the right phase",
+        "Catch slippage in weekly reviews"
+      ]
+    },
+    {
+      "type": "cta",
+      "headline": ["Planning a", "commercial build?"],
+      "accentLine": 1,
+      "cta": { "comment": "Plan", "text": "and we'll walk your timeline" }
+    }
+  ]
+}
